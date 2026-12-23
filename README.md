@@ -1,5 +1,21 @@
 # Portafolio — Juan Montes Sabogal
 
+**🌐 https://juanmontessabogal.github.io/**
+
+[![Portafolio de Juan Montes Sabogal](assets/og.jpg)](https://juanmontessabogal.github.io/)
+
+**EN:** My personal portfolio: data, BI and software case studies, experience and resume. Bilingual
+(Spanish/English), light and dark mode. Built from scratch with HTML, CSS and
+JavaScript (no frameworks), generated with a small Node.js script and hosted on GitHub Pages.
+
+**ES:** Mi portafolio personal: casos de datos, BI y software, experiencia y hoja de vida. Bilingüe,
+con modo claro y oscuro. Hecho desde cero con HTML, CSS y JavaScript (sin
+frameworks), generado con un pequeño script de Node.js y publicado con GitHub Pages.
+
+---
+
+## Notas para editar el sitio
+
 Sitio estático (HTML, CSS y JavaScript sin frameworks), bilingüe ES/EN, con modo claro y oscuro,
 publicado con GitHub Pages en **https://juanmontessabogal.github.io/**.
 
