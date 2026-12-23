@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /cv/
+Sitemap: https://juanmontessabogal.github.io/sitemap.xml

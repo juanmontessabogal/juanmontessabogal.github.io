@@ -1,0 +1,17 @@
+{
+  "name": "juan-montes-portfolio",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "images": "node _src/images.mjs",
+    "build": "node _src/build.mjs",
+    "cv": "node _src/cv.mjs",
+    "serve": "npx --yes serve -l 4174 ."
+  },
+  "devDependencies": {
+    "@fontsource/ibm-plex-mono": "^5.3.2",
+    "@fontsource/ibm-plex-sans": "^5.3.1",
+    "@fontsource/instrument-serif": "^5.3.1",
+    "sharp": "^0.35.6"
+  }
+}

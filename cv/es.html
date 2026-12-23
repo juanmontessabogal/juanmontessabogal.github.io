@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Juan Montes Sabogal - Hoja de vida</title>
+<meta name="author" content="Juan Montes Sabogal">
+<meta name="description" content="Hoja de vida de Juan Montes Sabogal: analítica de datos, inteligencia de negocios, Python y SQL.">
+<style>
+  @page { size: Letter; margin: 0.4in 0.55in 0.35in 0.55in; }
+  :root { --ink: #1a1a1a; --accent: #1f3864; --muted: #4a4a4a; --rule: #9aa7bd; --fs: 9.8pt; }
+  * { box-sizing: border-box; }
+  html { background: #e9ecf1; }
+  @media print { html { background: #fff; } }
+  body {
+    margin: 0; color: var(--ink); background: #fff;
+    font-family: Calibri, Carlito, "Segoe UI", Arial, Helvetica, sans-serif;
+    font-size: var(--fs); line-height: 1.25;
+    -webkit-print-color-adjust: exact; print-color-adjust: exact;
+  }
+  @media screen {
+    body { width: 8.5in; min-height: 11in; margin: 24px auto; padding: 0.45in 0.55in 0.4in;
+           box-shadow: 0 2px 14px rgba(0,0,0,.18); }
+  }
+  @media screen and (max-width: 860px) {
+    body { width: auto; min-height: 0; margin: 0; padding: 16px; box-shadow: none; }
+  }
+  header { text-align: center; margin-bottom: 5pt; }
+  h1 { margin: 0; font-size: 21pt; letter-spacing: 1.5pt; color: var(--accent); font-weight: 700; }
+  .headline { margin: 1pt 0 2pt; font-size: 11pt; font-weight: 700; color: var(--ink); }
+  .contact { margin: 0; font-size: 9.4pt; color: var(--muted); }
+  .contact a { color: var(--muted); text-decoration: none; }
+  h2 {
+    margin: 7pt 0 3pt; padding-bottom: 1pt; font-size: 10.8pt; letter-spacing: 1pt;
+    text-transform: uppercase; color: var(--accent); border-bottom: 0.9pt solid var(--rule);
+  }
+  p { margin: 0; }
+  .summary { text-align: justify; }
+  .entry { margin-top: 3.5pt; }
+  .entry:first-of-type { margin-top: 0; }
+  .row { display: flex; justify-content: space-between; align-items: baseline; gap: 10pt; }
+  .row .what { font-weight: 700; }
+  .row .when { white-space: nowrap; font-weight: 700; }
+  .sub { font-style: italic; color: var(--muted); }
+  .role { margin-top: 2pt; }
+  .role .what { font-weight: 700; font-style: italic; }
+  .role .when { font-weight: 400; font-style: italic; }
+  .tech { font-weight: 400; font-style: italic; color: var(--muted); }
+  ul { margin: 1.5pt 0 0; padding-left: 13pt; }
+  li { margin: 0 0 1.4pt; text-align: justify; }
+  li::marker { color: var(--accent); }
+  .skills p { margin-bottom: 1.2pt; }
+  .skills b, .lang b { color: var(--ink); }
+  .nw { white-space: nowrap; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>JUAN MONTES SABOGAL</h1>
+  <p class="headline">Analista de Datos | Inteligencia de Negocios (BI) | Python y SQL</p>
+  <p class="contact">Bogotá, Colombia | <a href="mailto:montessabogaljuan@icloud.com">montessabogaljuan@icloud.com</a></p>
+  <p class="contact"><a href="https://www.linkedin.com/in/juan-montes-sabogal-8b3b33260">linkedin.com/in/juan-montes-sabogal-8b3b33260</a> | <a href="https://github.com/juanmontessabogal">github.com/juanmontessabogal</a> | <a href="https://juanmontessabogal.github.io/">juanmontessabogal.github.io</a></p>
+</header>
+
+<section>
+  <h2>Perfil profesional</h2>
+  <p class="summary">Estudiante de último año de Ingeniería Informática (énfasis en Analítica de Datos) y practicante de TI (datos y BI) en Dental Network, donde construyo los informes diarios que usan los equipos en México y Colombia. Trabajo principalmente con SQL, Python y Power BI, y también me encargo de servidores Linux y soporte técnico. Bilingüe (español e inglés C1), con experiencia en servicio al cliente y liderazgo de equipo en dos veranos en Hersheypark, EE. UU.</p>
+</section>
+
+<section>
+  <h2>Experiencia profesional</h2>
+
+  <div class="entry">
+    <div class="row"><span class="what">Dental Network | Practicante de TI – Datos e Inteligencia de Negocios</span><span class="when">ago. 2026 – feb. 2027</span></div>
+    <p class="sub">La Clínica Dental S.A.S., parte de un grupo de clínicas dentales con operación en Colombia y México | Bogotá, Colombia</p>
+    <ul>
+      <li>Reconstruí el informe principal de Power BI como una aplicación web en Python que recalcula sus medidas DAX, da las mismas cifras que Power BI y se publica sola cada mañana.</li>
+      <li>Automaticé el ETL diario de varios sistemas del negocio por APIs y SQL, con controles que frenan la publicación si una fuente llega tarde.</li>
+      <li>Acordé con los líderes de ambos países las definiciones de las métricas y documenté cada decisión.</li>
+      <li>Unifiqué los informes de varias clínicas en una plataforma, con los datos de contacto ocultos y acceso por permisos.</li>
+      <li>Construí un tablero en tiempo real y un pronóstico mensual con ML (Random Forest, gradient boosting).</li>
+      <li>Atendí tickets de soporte técnico (instalación de programas, problemas de red y VPN, servidores y accesos de usuarios), explicando cada solución en lenguaje sencillo.</li>
+    </ul>
+  </div>
+
+  <div class="entry">
+    <div class="row"><span class="what">Hersheypark (Hershey Entertainment &amp; Resorts)</span><span class="when">Hershey, Pensilvania, EE. UU.</span></div>
+    <div class="row role"><span class="what">Assistant Team Leader (sublíder de equipo), Alimentos y Bebidas</span><span class="when">may. 2026 – ago. 2026</span></div>
+    <ul>
+      <li>Me ascendieron tras el primer verano: apoyé al líder con los turnos, las estaciones y la capacitación del personal nuevo.</li>
+    </ul>
+    <div class="row role"><span class="what">Food &amp; Beverage Clerk (auxiliar de alimentos y bebidas)</span><span class="when">may. 2025 – jul. 2025</span></div>
+    <ul>
+      <li>Atendí en inglés a visitantes en un punto de comida de alto movimiento, manejé la caja y resolví quejas en el momento.</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <h2>Proyectos</h2>
+  <div class="entry">
+    <div class="row"><span class="what">Nails Care by Paula, nailscarebypaula.com <span class="tech">| Next.js, Tailwind CSS, Vercel</span></span><span class="when">2026</span></div>
+    <ul>
+      <li>Diseñé y desarrollé el sitio web de un negocio de cuidado de uñas: catálogo de productos, pedidos por WhatsApp, preguntas frecuentes y páginas legales, con SEO básico y dominio propio en Vercel.</li>
+    </ul>
+  </div>
+  <div class="entry">
+    <div class="row"><span class="what">Predicción de abandono de clientes bancarios <span class="tech">| Python, scikit-learn, LightGBM, SMOTE, Streamlit</span></span><span class="when">2026</span></div>
+    <ul>
+      <li>Desarrollé un modelo que predice cuáles de 10.127 clientes de un banco tienen más riesgo de irse. LightGBM detectó al 85 % de ellos, frente al 47 % del modelo base, y los resultados se ven en un tablero en Streamlit.</li>
+    </ul>
+  </div>
+  <div class="entry">
+    <div class="row"><span class="what">Sistema de gestión de inventarios <span class="tech">| Java, Spring Boot, MySQL, React, Docker, GitHub Actions</span></span><span class="when">2024</span></div>
+    <ul>
+      <li>Con dos compañeros desarrollé una API REST y una aplicación en React para gestionar productos, existencias y categorías.</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <h2>Educación</h2>
+  <div class="entry">
+    <div class="row"><span class="what">Universidad de La Sabana | Ingeniería Informática, énfasis en Analítica de Datos</span><span class="when">ene. 2022 – mar. 2027 (previsto)</span></div>
+    <p><b>Cursos relevantes:</b> Analítica de Datos, Aprendizaje de Máquina, Big Data, Visualización de Datos, Bases de Datos, Arquitectura de Software, Inteligencia Artificial, Ciberseguridad, Infraestructura de TI, Gerencia de Operaciones de TI, Gestión de Proyectos.</p>
+  </div>
+</section>
+
+<section class="skills">
+  <h2>Habilidades</h2>
+  <p><b>Datos y BI:</b> SQL (MySQL), Power BI, DAX, Power Query (M), ETL, modelado de datos, visualización de datos, diseño de KPI, Excel</p>
+  <p><b>Programación:</b> Python (pandas, NumPy, scikit-learn, LightGBM, FastAPI, Streamlit), JavaScript, Next.js, React, HTML/CSS, Java</p>
+  <p><b>Machine learning:</b> clasificación, datos desbalanceados, pronóstico de series de tiempo, validación de modelos</p>
+  <p><b>Infraestructura y TI:</b> Linux, Bash, PowerShell, cron, SSH, VPN, Docker, Git/GitHub, GitHub Actions, APIs REST, OAuth</p>
+  <p><b>Competencias:</b> comunicación con el negocio, servicio al cliente, liderazgo de equipos, documentación técnica, desarrollo con IA</p>
+</section>
+
+<section class="lang">
+  <h2>Idiomas</h2>
+  <p><b>Español:</b> nativo | <b>Inglés:</b> avanzado (C1 en comprensión auditiva, lectura, escritura y conversación; iTEP Academic, 2026)</p>
+</section>
+
+</body>
+</html>

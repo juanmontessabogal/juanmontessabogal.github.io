@@ -1,0 +1,6 @@
+node_modules/
+_test/
+.DS_Store
+Thumbs.db
+# Privado: contiene el teléfono y los textos internos originales que se reemplazan
+_src/cv.mjs
