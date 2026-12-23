@@ -334,7 +334,7 @@ ${header(base, true)}
         </div>
       </div>
       <div class="hero__photo fade-in" style="--d:.35s">
-        <figure class="portrait">${await img('juan', L('Juan Montes Sabogal en Miami, Florida', 'Juan Montes Sabogal in Miami, Florida'), { sizes: '(min-width:860px) 34vw, 90vw', eager: true })}</figure>
+        <figure class="portrait">${await img('juan', L('Foto de Juan Montes Sabogal', 'Photo of Juan Montes Sabogal'), { sizes: '(min-width:860px) 34vw, 90vw', eager: true })}</figure>
         <div class="whoami" role="note" aria-label="Datos rápidos" data-en-attr="aria-label|Quick facts">
           <div class="whoami__bar" aria-hidden="true"><i></i><i></i><i></i></div>
           <p class="whoami__cmd"><b>$</b> whoami</p>

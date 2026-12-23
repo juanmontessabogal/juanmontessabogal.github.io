@@ -35,8 +35,8 @@ export const home = {
   whoami: [
     { k: t('rol', 'role'), v: t('datos · BI · software', 'data · BI · software') },
     { k: t('idiomas', 'languages'), v: t('español · inglés C1', 'Spanish · English C1') },
-    { k: t('base', 'based in'), v: t('Bogotá ⇄ Hershey, PA', 'Bogotá ⇄ Hershey, PA') },
-    { k: t('foto', 'photo'), v: t('Miami, FL', 'Miami, FL') },
+    { k: t('base', 'based in'), v: t('Bogotá, Colombia', 'Bogotá, Colombia') },
+    { k: t('desde', 'from'), v: t('marzo de 2027', 'March 2027') },
   ],
   stats: [
     { big: '2', unit: t('países', 'countries'), label: t('con informes que construyo y opero a diario: Colombia y México', 'with reporting I build and run daily: Colombia and Mexico') },
